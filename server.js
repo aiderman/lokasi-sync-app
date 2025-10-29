@@ -20,7 +20,11 @@ app.get('/health', (req, res) => {
     res.json({ status: 'OK', message: 'Server running' });
 });
 
-app.listen(PORT, () => {
+// app.listen(PORT, () => {
+//     console.log(`🚀 Server berjalan di port ${PORT}`);
+//     console.log(`📍 Sync endpoint: http://localhost:${PORT}/api/lokasi/sync/start`);
+// });
+app.listen(PORT, '0.0.0.0', () => {
     console.log(`🚀 Server berjalan di port ${PORT}`);
     console.log(`📍 Sync endpoint: http://localhost:${PORT}/api/lokasi/sync/start`);
 });
